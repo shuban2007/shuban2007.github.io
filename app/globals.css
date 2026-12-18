@@ -2,52 +2,381 @@
 @tailwind components;
 @tailwind utilities;
 
+@font-face {
+  font-family: "Finlandica Headline";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("../public/assets/fonts/finlandica-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Finlandica Headline";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("../public/assets/fonts/finlandica-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Public Sans";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("../public/assets/fonts/public-sans-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Public Sans";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("../public/assets/fonts/public-sans-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Share Tech Mono";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../public/assets/fonts/share-tech-mono-400-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Chakra Petch";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("../public/assets/fonts/chakra-petch-700-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Chakra Petch";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("../public/assets/fonts/chakra-petch-700-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
 :root {
-  --black:  #000000;
-  --navy:   #14213D;
-  --amber:  #FCA311;
-  --grey:   #E5E5E5;
-  --white:  #FFFFFF;
+  color-scheme: dark;
+  --r-bezel-top-x: 0%; --r-bezel-top-y: 0%; --r-bezel-top-w: 100%; --r-bezel-top-h: 17.2%;
+  --r-bezel-left-x: 0%; --r-bezel-left-y: 17.2%; --r-bezel-left-w: 10.86%; --r-bezel-left-h: 77.51%;
+  --r-bezel-right-x: 89.14%; --r-bezel-right-y: 17.2%; --r-bezel-right-w: 10.86%; --r-bezel-right-h: 77.51%;
+  --r-bezel-bottom-x: 0%; --r-bezel-bottom-y: 94.71%; --r-bezel-bottom-w: 100%; --r-bezel-bottom-h: 5.29%;
+  --r-marquee-title-x: 23.66%; --r-marquee-title-y: 1.85%; --r-marquee-title-w: 52.68%; --r-marquee-title-h: 6.08%;
+  --r-shortcut-quest-x: 12.05%; --r-shortcut-quest-y: 20.11%; --r-shortcut-quest-w: 4.32%; --r-shortcut-quest-h: 7.67%;
+  --r-shortcut-rexmusic-x: 11.76%; --r-shortcut-rexmusic-y: 29.63%; --r-shortcut-rexmusic-w: 4.91%; --r-shortcut-rexmusic-h: 7.67%;
+  --r-shortcut-astra-x: 12.05%; --r-shortcut-astra-y: 39.42%; --r-shortcut-astra-w: 4.32%; --r-shortcut-astra-h: 7.67%;
+  --r-shortcut-concom-x: 11.76%; --r-shortcut-concom-y: 49.21%; --r-shortcut-concom-w: 4.91%; --r-shortcut-concom-h: 7.67%;
+  --r-start-menu-x: 11.31%; --r-start-menu-y: 61.38%; --r-start-menu-w: 11.31%; --r-start-menu-h: 28.84%;
+  --r-start-menu-rail-x: 11.61%; --r-start-menu-rail-y: 62.04%; --r-start-menu-rail-w: 1.71%; --r-start-menu-rail-h: 27.51%;
+  --r-win-astra-x: 56.55%; --r-win-astra-y: 26.32%; --r-win-astra-w: 26.34%; --r-win-astra-h: 35.19%;
+  --r-astra-telemetry-plate-x: 57.44%; --r-astra-telemetry-plate-y: 30.42%; --r-astra-telemetry-plate-w: 24.55%; --r-astra-telemetry-plate-h: 24.6%;
+  --r-win-quest-x: 34.45%; --r-win-quest-y: 33.6%; --r-win-quest-w: 31.4%; --r-win-quest-h: 42.59%;
+  --r-quest-stage-art-x: 35.49%; --r-quest-stage-art-y: 42.06%; --r-quest-stage-art-w: 29.32%; --r-quest-stage-art-h: 32.28%;
+  --r-taskbar-x: 11.16%; --r-taskbar-y: 90.21%; --r-taskbar-w: 77.68%; --r-taskbar-h: 4.5%;
 }
 
 @layer base {
+  html,
   body {
-    @apply bg-black text-grey antialiased w-full overflow-x-hidden relative min-h-screen z-0;
-    cursor: none; /* Custom cursor is enabled */
+    margin: 0;
+    padding: 0;
+    background-color: #0b1116;
+    color: #e6e2d6;
+    font-family: "Public Sans", sans-serif;
+    overflow-x: hidden;
   }
 
   ::selection {
-    background-color: rgba(252, 163, 17, 0.3);
-    color: #FCA311;
+    background-color: rgba(229, 159, 40, 0.35);
+    color: #eceae0;
+  }
+
+  /* Theme scrollbars inside OS windows */
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: #4f5e64 #0f242b;
+  }
+
+  *::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+
+  *::-webkit-scrollbar-track {
+    background: #0d1c21;
+  }
+
+  *::-webkit-scrollbar-thumb {
+    background: #3d4e55;
+    border: 1px solid #0d1c21;
+  }
+
+  *::-webkit-scrollbar-thumb:hover {
+    background: #e59f28;
   }
 }
 
-/* Base custom cursor rule for devices that support hover */
-@media (hover: none) and (pointer: coarse) {
-  body {
-    cursor: auto;
+/* Classic beveled 2px OS window & button surface */
+.os-bevel {
+  background-color: #dbd8cc;
+  border-top: 2px solid #f4f2ea;
+  border-left: 2px solid #f4f2ea;
+  border-right: 2px solid #595852;
+  border-bottom: 2px solid #595852;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
+}
+
+.os-bevel-inset {
+  border-top: 2px solid #595852;
+  border-left: 2px solid #595852;
+  border-right: 2px solid #f4f2ea;
+  border-bottom: 2px solid #f4f2ea;
+}
+
+.os-btn {
+  background-color: #dbd8cc;
+  color: #161d26 !important;
+  border-top: 1.5px solid #f4f2ea;
+  border-left: 1.5px solid #f4f2ea;
+  border-right: 1.5px solid #595852;
+  border-bottom: 1.5px solid #595852;
+  transition: background-color 120ms ease, transform 90ms ease;
+}
+
+.os-btn:hover {
+  background-color: #e7e4d8;
+}
+
+.os-btn:active,
+.os-btn[data-active="true"] {
+  border-top: 1.5px solid #595852;
+  border-left: 1.5px solid #595852;
+  border-right: 1.5px solid #f4f2ea;
+  border-bottom: 1.5px solid #f4f2ea;
+  background-color: #c8c5b8;
+}
+
+/* Subtle CRT / LCD pixel-pitch grille, rolling V-sync bar & slowly wandering horizontal sync-glitch tears */
+.crt-scanlines {
+  background-image: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0.24) 0px,
+    rgba(0, 0, 0, 0.24) 1px,
+    transparent 1px,
+    transparent 3px
+  );
+  background-size: 100% 3px;
+}
+
+@keyframes lcdVsyncRoll {
+  0% {
+    top: -18%;
+  }
+  100% {
+    top: 108%;
   }
 }
 
-@layer utilities {
-  /* Soft amber bloom behind card */
-  .glow-amber {
-    box-shadow: 0 0 20px rgba(252, 163, 17, 0.15);
+@keyframes lcdTearWanderA {
+  0% {
+    top: 14%;
+    transform: translate3d(0, 0, 0) scaleX(1);
+    opacity: 0.42;
   }
-  
-  .glow-amber-strong {
-    box-shadow: 0 0 24px rgba(252, 163, 17, 0.4);
+  23% {
+    top: 38%;
+    transform: translate3d(2px, 0, 0) scaleX(1.006);
+    opacity: 0.58;
   }
-
-  .shimmer-mask {
-    -webkit-mask-image: linear-gradient(to right, rgba(0,0,0,0) 0%, rgba(0,0,0,1) 20%, rgba(0,0,0,1) 80%, rgba(0,0,0,0) 100%);
-    mask-image: linear-gradient(to right, rgba(0,0,0,0) 0%, rgba(0,0,0,1) 20%, rgba(0,0,0,1) 80%, rgba(0,0,0,0) 100%);
+  25% {
+    top: 39%;
+    transform: translate3d(-4px, 0, 0) scaleX(0.992);
+    opacity: 0.84;
+  }
+  28% {
+    top: 41%;
+    transform: translate3d(1px, 0, 0) scaleX(1);
+    opacity: 0.48;
+  }
+  56% {
+    top: 69%;
+    transform: translate3d(-2px, 0, 0) scaleX(1.004);
+    opacity: 0.62;
+  }
+  74% {
+    top: 52%;
+    transform: translate3d(3px, 0, 0) scaleX(0.995);
+    opacity: 0.78;
+  }
+  77% {
+    top: 50%;
+    transform: translate3d(0, 0, 0) scaleX(1);
+    opacity: 0.45;
+  }
+  100% {
+    top: 14%;
+    transform: translate3d(0, 0, 0) scaleX(1);
+    opacity: 0.42;
   }
 }
 
-/* Disable custom cursor on mobile */
-@media screen and (max-width: 768px) {
-  .custom-cursor {
-    display: none !important;
+@keyframes lcdTearWanderB {
+  0% {
+    top: 76%;
+    transform: translate3d(0, 0, 0);
+    opacity: 0.35;
+  }
+  34% {
+    top: 58%;
+    transform: translate3d(-3px, 0, 0);
+    opacity: 0.62;
+  }
+  52% {
+    top: 26%;
+    transform: translate3d(3px, 0, 0);
+    opacity: 0.76;
+  }
+  55% {
+    top: 24%;
+    transform: translate3d(0, 0, 0);
+    opacity: 0.38;
+  }
+  81% {
+    top: 62%;
+    transform: translate3d(-2px, 0, 0);
+    opacity: 0.54;
+  }
+  100% {
+    top: 76%;
+    transform: translate3d(0, 0, 0);
+    opacity: 0.35;
+  }
+}
+
+@keyframes lcdHorizontalDrift {
+  0%,
+  89%,
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+  91% {
+    transform: translate3d(1.5px, 0, 0);
+  }
+  93% {
+    transform: translate3d(-1.5px, 0, 0);
+  }
+  95% {
+    transform: translate3d(0.75px, 0, 0);
+  }
+}
+
+.lcd-vsync-roll {
+  background: linear-gradient(
+    to bottom,
+    transparent 0%,
+    rgba(56, 213, 216, 0.04) 28%,
+    rgba(229, 159, 40, 0.07) 50%,
+    rgba(56, 213, 216, 0.05) 72%,
+    transparent 100%
+  );
+  animation: lcdVsyncRoll 12s linear infinite;
+}
+
+.lcd-tear-a {
+  background: linear-gradient(
+    90deg,
+    rgba(208, 74, 41, 0.24) 0%,
+    rgba(56, 213, 216, 0.26) 28%,
+    rgba(229, 159, 40, 0.22) 62%,
+    rgba(56, 213, 216, 0.18) 100%
+  );
+  box-shadow:
+    0 -1px 0 rgba(56, 213, 216, 0.18),
+    0 1px 0 rgba(208, 74, 41, 0.22);
+  animation: lcdTearWanderA 11.5s linear infinite;
+}
+
+.lcd-tear-b {
+  background: linear-gradient(
+    90deg,
+    rgba(56, 213, 216, 0.14) 0%,
+    rgba(229, 159, 40, 0.22) 45%,
+    rgba(208, 74, 41, 0.16) 80%,
+    rgba(56, 213, 216, 0.2) 100%
+  );
+  animation: lcdTearWanderB 15.3s linear infinite;
+}
+
+.lcd-hhold-pulse {
+  animation: lcdHorizontalDrift 8.7s linear infinite;
+}
+
+.lcd-glitch-band-static {
+  background: linear-gradient(
+    90deg,
+    rgba(217, 78, 40, 0.12) 0%,
+    rgba(56, 213, 216, 0.16) 32%,
+    rgba(229, 159, 40, 0.14) 64%,
+    rgba(56, 213, 216, 0.1) 100%
+  );
+  opacity: 0.35;
+}
+
+/* Lightweight hardware-accelerated 3D cabinet perspective (no WebGL) */
+.arcade-cabinet-3d {
+  perspective: 1800px;
+}
+
+.arcade-chassis-3d {
+  transform: rotateX(0.65deg) translateZ(0);
+  transform-style: preserve-3d;
+  box-shadow:
+    0 28px 70px rgba(0, 0, 0, 0.78),
+    0 0 0 1px rgba(255, 255, 255, 0.05);
+}
+
+@keyframes roadmapSignalFlow {
+  0% {
+    stroke-dashoffset: 0;
+  }
+  100% {
+    stroke-dashoffset: -40;
+  }
+}
+
+@keyframes roadmapBeaconRing {
+  0% {
+    transform: scale(1);
+    opacity: 0.72;
+  }
+  100% {
+    transform: scale(1.42);
+    opacity: 0;
+  }
+}
+
+.roadmap-signal-flow {
+  animation: roadmapSignalFlow 1.5s linear infinite;
+}
+
+.roadmap-beacon-ring {
+  animation: roadmapBeaconRing 2.1s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lcd-vsync-roll,
+  .lcd-tear-a,
+  .lcd-tear-b,
+  .lcd-hhold-pulse,
+  .roadmap-signal-flow,
+  .roadmap-beacon-ring {
+    animation: none !important;
+  }
+  .arcade-chassis-3d {
+    transform: none;
   }
 }
