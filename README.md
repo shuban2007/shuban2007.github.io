@@ -1,19 +1,17 @@
 <div align="center">
-
-<img src="./public/logo.png" alt="shuban.githubpages logo" width="84" height="84" />
-
-# shuban.githubpages — SHUBAN_OS // Arcade Workstation 2.6
-
-**An interactive retro desktop OS portfolio crafted as a static Next.js application.**  
-Built by **Shuban Shinde** — Creative Technologist, Full-Stack Builder, and VISTA 2026 ML-2 Web-A-Thon Hackathon Winner.
-
-[![GitHub Pages](https://img.shields.io/badge/Host-GitHub%20Pages-0A0F14?style=flat-square&logo=github&logoColor=E59F28)](https://shuban2007.github.io/portfolio/)
-[![Next.js](https://img.shields.io/badge/Next.js-16%20Static%20Export-0A0F14?style=flat-square&logo=nextdotjs&logoColor=38D5D8)](https://nextjs.org/)
-[![TypeScript](https://img.shields.io/badge/TypeScript-5-0A0F14?style=flat-square&logo=typescript&logoColor=38D5D8)](https://www.typescriptlang.org/)
-[![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-3.4-0A0F14?style=flat-square&logo=tailwindcss&logoColor=38D5D8)](https://tailwindcss.com/)
-
-**Live Site:** [https://shuban2007.github.io/portfolio/](https://shuban2007.github.io/portfolio/)
-
+  <img src="./public/logo.png" alt="shuban.githubpages logo" width="84" height="84" />
+  <h1>shuban.githubpages — SHUBAN_OS // Arcade Workstation 2.6</h1>
+  <p>
+    <strong>An interactive retro desktop OS portfolio crafted as a static Next.js application.</strong><br />
+    Built by <strong>Shuban Shinde</strong> — Creative Technologist, Full-Stack Builder, and VISTA 2026 ML-2 Web-A-Thon Hackathon Winner.
+  </p>
+  <p>
+    <a href="https://shuban2007.github.io/"><img src="https://img.shields.io/badge/Host-GitHub%20Pages-0A0F14?style=flat-square&logo=github&logoColor=E59F28" alt="GitHub Pages" /></a>
+    <a href="https://nextjs.org/"><img src="https://img.shields.io/badge/Next.js-16%20Static%20Export-0A0F14?style=flat-square&logo=nextdotjs&logoColor=38D5D8" alt="Next.js" /></a>
+    <a href="https://www.typescriptlang.org/"><img src="https://img.shields.io/badge/TypeScript-5-0A0F14?style=flat-square&logo=typescript&logoColor=38D5D8" alt="TypeScript" /></a>
+    <a href="https://tailwindcss.com/"><img src="https://img.shields.io/badge/Tailwind%20CSS-3.4-0A0F14?style=flat-square&logo=tailwindcss&logoColor=38D5D8" alt="Tailwind CSS" /></a>
+  </p>
+  <p><strong>Live Site:</strong> <a href="https://shuban2007.github.io/">https://shuban2007.github.io/</a></p>
 </div>
 
 ---
@@ -92,29 +90,29 @@ npm run lint
 npm run build
 ```
 
-To build locally with the exact GitHub Pages `/portfolio` subpath:
+To build locally with an optional subpath (for forked project pages):
 
 ```bash
 # macOS / Linux
-GITHUB_PAGES=1 npx next build
+PAGES_BASE_PATH=/portfolio npm run build
 
 # Windows PowerShell
-$env:GITHUB_PAGES="1"; npx next build
+$env:PAGES_BASE_PATH="/portfolio"; npm run build
 ```
 
 Preview the generated `./out` static output using any static file server (e.g., `npx serve out`).
 
 ---
 
-## GitHub Pages Deployment
+## GitHub Pages Deployment (`shuban2007.github.io`)
 
 Deployment is automated by [`.github/workflows/deploy.yml`](./.github/workflows/deploy.yml) on every push to `main`:
 
-1. Sets `GITHUB_PAGES=1` so Next.js exports static assets configured cleanly for `/portfolio/`.
-2. Runs `npm run lint` and `npx next build` (`./out` + `.nojekyll`).
+1. Resolves the repository base path via `actions/configure-pages` (root `/` when hosted in `shuban2007/shuban2007.github.io`).
+2. Runs `npm run lint` and `npm run build` (`./out`, `.nojekyll`, and mirrored RSC `.txt` routes).
 3. Publishes `./out` via `actions/upload-pages-artifact` and `actions/deploy-pages`.
 
-Ensure **Settings → Pages → Build and deployment → Source** is set to **GitHub Actions** in the `shuban2007/portfolio` repository.
+Make sure **Settings → Pages → Build and deployment → Source** is set to **GitHub Actions** in `shuban2007/shuban2007.github.io`.
 
 ---
 
