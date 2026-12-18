@@ -1,9 +1,9 @@
 <div align="center">
-  <img src="./public/logo.png" alt="shuban.githubpages logo" width="84" height="84" />
-  <h1>shuban.githubpages — SHUBAN_OS // Arcade Workstation 2.6</h1>
+  <img src="./public/logo.png" alt="Shuban Shinde logo" width="84" height="84" />
+  <h1>Shuban Shinde — Interactive Retro OS Portfolio</h1>
   <p>
-    <strong>An interactive retro desktop OS portfolio crafted as a static Next.js application.</strong><br />
-    Built by <strong>Shuban Shinde</strong> — Creative Technologist, Full-Stack Builder, and VISTA 2026 ML-2 Web-A-Thon Hackathon Winner.
+    <strong>An interactive retro workstation portfolio built with Next.js static export.</strong><br />
+    Creative Technologist · Full-Stack Builder · VISTA 2026 ML-2 Web-A-Thon Hackathon Winner
   </p>
   <p>
     <a href="https://shuban2007.github.io/"><img src="https://img.shields.io/badge/Host-GitHub%20Pages-0A0F14?style=flat-square&logo=github&logoColor=E59F28" alt="GitHub Pages" /></a>
@@ -18,20 +18,20 @@
 
 ## Overview
 
-**`shuban.githubpages`** reimagines a personal software portfolio as a responsive, dark-mode retro CRT workstation (`SHUBAN_OS v2.6`). Instead of static project cards, visitors boot into an interactive desktop shell featuring movable OS windows, live sandboxed project demos, an original 3-stage arcade mini-game, spatial LCD shader overlays, ambient seasonal music playback, and local geolocation telemetry—exported 100% statically with zero backend tracking.
+**`SHUBAN_OS`** is a static, client-first developer portfolio designed around an interactive retro CRT workstation UI (`v2.6`). Instead of static project cards, visitors boot into a responsive desktop workspace featuring movable OS windows, live sandboxed project demos, an original 3-stage arcade mini-game, spatial LCD shader overlays, ambient seasonal music playback, and local geolocation weather telemetry—without backend databases or analytics tracking.
 
 ---
 
 ## Core OS Capabilities
 
-| Application / Module | Description |
-| :--- | :--- |
-| **`SHUBAN BIOS v2.6`** | Authentic 6.0-second cold boot sequence (`BootScreenOverlay`) with sequential hardware/audio diagnostics, paired with SPA session continuity when closing subpages. |
-| **`DEV_ROADMAP.EXE`** | Movable, maximizable, pan-and-inspect 7-stage engineering journey (`Early 2024` through `2026 – Present`) adapting dynamically via `ResizeObserver` to any viewport ratio. |
-| **`PIXEL_PLANE.EXE`** | Zero-dependency **HTML5 Canvas (`180x320`)** vertical-scrolling 3-stage shooter with procedural 16-color pixel bitmaps, 6 enemy classes, 3 bosses, Web Audio 8-bit synth SFX, **game-only audio mute** (preserving OS music), interactive Pause/Resume overlay, and automatic pause when interacting outside the game window. |
-| **`AUDIO_DECK.EXE`** | Docked bottom-right mini music player with Core (`Default BGM`, `Techno Pulse`, `Beach Vibes`) and Seasonal (`Summer`, `Winter`, `Rain`) themes, shuffle/transport controls, independent `25%` BGM / `50%` SFX defaults, and non-overlapping HTML5 Audio channels. |
-| **`WEATHER.SYS` & Tray** | Top-right desktop & mobile weather widget + taskbar clock (`12H`/`24H` calendar popover) pulling live [Open-Meteo](https://open-meteo.com/) telemetry via browser geolocation or instant city presets (`Mumbai`, `Tokyo`, `London`, `Reykjavik`), with `°C`/`°F` toggling and seasonal track sync. |
-| **Animated LCD Shader** | Toggleable `GLITCH` (V-sync sweep + dual wandering sync-tear bands), `LOW`, and `CLEAN` CRT overlays honoring `prefers-reduced-motion`. |
+| Application / Module             | Description                                                                                                                                                                                                                                                                                                                                 |
+| :------------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| **`SHUBAN BIOS v2.6`**   | Authentic 6.0-second cold boot sequence (`BootScreenOverlay`) with sequential hardware/audio diagnostics, paired with SPA session continuity when closing subpages.                                                                                                                                                                       |
+| **`DEV_ROADMAP.EXE`**    | Movable, maximizable, pan-and-inspect 7-stage engineering journey (`Early 2024` through `2026 – Present`) adapting dynamically via `ResizeObserver` to any viewport ratio.                                                                                                                                                           |
+| **`PIXEL_PLANE.EXE`**    | Zero-dependency **HTML5 Canvas (`180x320`)** vertical-scrolling 3-stage shooter with procedural 16-color pixel bitmaps, 6 enemy classes, 3 bosses, Web Audio 8-bit synth SFX, **game-only audio mute** (preserving OS music), interactive Pause/Resume overlay, and automatic pause when interacting outside the game window. |
+| **`AUDIO_DECK.EXE`**     | Docked bottom-right mini music player with Core (`Default BGM`, `Techno Pulse`, `Beach Vibes`) and Seasonal (`Summer`, `Winter`, `Rain`) themes, shuffle/transport controls, independent `25%` BGM / `50%` SFX defaults, and non-overlapping HTML5 Audio channels.                                                          |
+| **`WEATHER.SYS` & Tray** | Top-right desktop & mobile weather widget + taskbar clock (`12H`/`24H` calendar popover) pulling live [Open-Meteo](https://open-meteo.com/) telemetry via browser geolocation or instant city presets (`Mumbai`, `Tokyo`, `London`, `Reykjavik`), with `°C`/`°F` toggling and seasonal track sync.                         |
+| **Animated LCD Shader**    | Toggleable `GLITCH` (V-sync sweep + dual wandering sync-tear bands), `LOW`, and `CLEAN` CRT overlays honoring `prefers-reduced-motion`.                                                                                                                                                                                             |
 
 ---
 
@@ -39,14 +39,14 @@
 
 Every flagship project is accessible directly inside sandboxed OS windows (`Live Demo` + `Specs & Stack`) and from the Start Menu and taskbar pins:
 
-| Project | Domain | Repository | Live Demo |
-| :--- | :--- | :--- | :--- |
-| **RexMusic** | Android Audio Player · Kotlin DSP & 48 kHz PCM Auto DJ | [shuban2007/rexmusic](https://github.com/shuban2007/rexmusic) | [rexmusic.antideploy.app](https://rexmusic.antideploy.app/) |
-| **Astra** *(By R3DL1NE.CO)* | AI Athlete Digital Twin · Three.js & Python ML | [shuban2007/Astra.](https://github.com/shuban2007/Astra.) | [astra-sports.vercel.app](https://astra-sports.vercel.app/) |
-| **ConCom** | Zero-Upload WebAssembly File Converter & Archive Workbench | [shuban2007/ConCom](https://github.com/shuban2007/ConCom) | [concom.antideploy.app](https://concom.antideploy.app/) |
-| **PhishGuard AI** *(By SlixCrew)* | Hybrid FastAPI & ML Phishing Scanner + Chrome Extension | [shuban2007/PhishGuard_AI](https://github.com/shuban2007/PhishGuard_AI) | [phishguardai-byslixcrew.netlify.app](https://phishguardai-byslixcrew.netlify.app) |
-| **ENV.MONITOR** | ESP8266 NodeMCU Environmental Telemetry over MQTT-TLS | [shuban2007/EnvMonitor](https://github.com/shuban2007/EnvMonitor) | [one-env-monitor.vercel.app](https://one-env-monitor.vercel.app) |
-| **Data Peel** | Client-Side Canvas & `ffmpeg.wasm` Metadata Sanitizer | [shuban2007/DataPeel](https://github.com/shuban2007/DataPeel) | [data-peel.vercel.app](https://data-peel.vercel.app) |
+| Project                                   | Domain                                                     | Repository                                                             | Live Demo                                                                         |
+| :---------------------------------------- | :--------------------------------------------------------- | :--------------------------------------------------------------------- | :-------------------------------------------------------------------------------- |
+| **RexMusic**                        | Android Audio Player · Kotlin DSP & 48 kHz PCM Auto DJ    | [shuban2007/rexmusic](https://github.com/shuban2007/rexmusic)           | [rexmusic.antideploy.app](https://rexmusic.antideploy.app/)                        |
+| **Astra** *(By R3DL1NE.CO)*       | AI Athlete Digital Twin · Three.js & Python ML            | [shuban2007/Astra.](https://github.com/shuban2007/Astra.)               | [astra-sports.vercel.app](https://astra-sports.vercel.app/)                        |
+| **ConCom**                          | Zero-Upload WebAssembly File Converter & Archive Workbench | [shuban2007/ConCom](https://github.com/shuban2007/ConCom)               | [concom.antideploy.app](https://concom.antideploy.app/)                            |
+| **PhishGuard AI** *(By SlixCrew)* | Hybrid FastAPI & ML Phishing Scanner + Chrome Extension    | [shuban2007/PhishGuard_AI](https://github.com/shuban2007/PhishGuard_AI) | [phishguardai-byslixcrew.netlify.app](https://phishguardai-byslixcrew.netlify.app) |
+| **ENV.MONITOR**                     | ESP8266 NodeMCU Environmental Telemetry over MQTT-TLS      | [shuban2007/EnvMonitor](https://github.com/shuban2007/EnvMonitor)       | [one-env-monitor.vercel.app](https://one-env-monitor.vercel.app)                   |
+| **Data Peel**                       | Client-Side Canvas & `ffmpeg.wasm` Metadata Sanitizer    | [shuban2007/DataPeel](https://github.com/shuban2007/DataPeel)           | [data-peel.vercel.app](https://data-peel.vercel.app)                               |
 
 ---
 
@@ -71,6 +71,7 @@ Every flagship project is accessible directly inside sandboxed OS windows (`Live
 ## Local Development & Static Build
 
 ### Prerequisites
+
 - Node.js 20+ (22 recommended)
 - npm 10+
 

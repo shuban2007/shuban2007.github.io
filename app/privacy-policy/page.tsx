@@ -5,7 +5,7 @@ import { PROFILE, PROJECTS } from "@/lib/portfolio-data";
 import ArcadeSubpageShell from "@/components/ArcadeSubpageShell";
 
 export const metadata: Metadata = {
-  title: "Privacy Policy — SHUBAN_OS | Shuban Shinde",
+  title: "Privacy Policy — Shuban Shinde",
   description:
     "Privacy Policy for Shuban Shinde's interactive retro portfolio workstation (SHUBAN_OS): zero server databases, zero tracking analytics, and transparent external live-demo boundaries.",
 };

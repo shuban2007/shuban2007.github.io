@@ -4,15 +4,15 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://shuban2007.github.io/"),
-  applicationName: "shuban.githubpages",
-  title: "shuban.githubpages // Shuban Shinde — Retro Arcade Workstation",
+  applicationName: "Shuban Shinde Portfolio",
+  title: "Shuban Shinde — Interactive Portfolio",
   description:
-    "Interactive retro arcade Windows OS portfolio of Shuban Shinde — Creative Technologist, TCET AI & Data Science, VISTA 2026 Hackathon Winner. Explore live demos for RexMusic, Astra, ConCom, PhishGuard AI, ENV.MONITOR, and Data Peel.",
+    "Interactive retro workstation portfolio of Shuban Shinde — Creative Technologist, Full-Stack Builder, TCET AI & Data Science, and VISTA 2026 Hackathon Winner.",
   openGraph: {
-    title: "shuban.githubpages // Shuban Shinde — Retro Arcade Workstation",
+    title: "Shuban Shinde — Interactive Portfolio",
     description:
-      "Interactive retro arcade Windows OS portfolio (shuban.githubpages) by Shuban Shinde.",
-    siteName: "shuban.githubpages",
+      "Interactive retro desktop OS portfolio of Shuban Shinde showcasing live software demos, AI projects, and systems work.",
+    siteName: "Shuban Shinde",
     url: "https://shuban2007.github.io/",
     type: "website",
   },
