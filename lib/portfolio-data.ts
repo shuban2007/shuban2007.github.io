@@ -117,10 +117,10 @@ export const TIMELINE_PHASES: TimelinePhase[] = [
   {
     id: 5,
     date: "Mid 2025",
-    title: "Advanced Projects & Systems Thinking",
-    desc: "Worked on complex systems including game development and Raspberry Pi integrations. Began focusing on scalability and real-world use cases.",
+    title: "Game Dev & Hardware Systems",
+    desc: "Built interactive experiences in Roblox Studio and gained hands-on hardware exposure through an ESP32-based environmental monitoring system. Connected real-time software logic with physical sensors, live telemetry, and practical real-world use cases.",
     tag: "Engineer",
-    insight: "Complexity is just simple things, compounded.",
+    insight: "Software hits differently when it drives both interactive worlds and real hardware.",
     xpBonus: 600,
   },
   {
