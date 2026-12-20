@@ -77,7 +77,7 @@ export default function ArcadeDesktopOs({
   initialOpenInfo,
   initialProjectId,
 }: ArcadeDesktopOsProps = {}) {
-  // Start with 6s BIOS CRT boot on first cold load, skip when returning from internal routes/deep-links
+  // Start with 4s BIOS CRT boot on first cold load, skip when returning from internal routes/deep-links
   const [booting, setBooting] = useState<boolean>(
     () => !initialOpenInfo && !initialProjectId && !shouldSkipBootOnSpa()
   );
@@ -257,7 +257,7 @@ export default function ArcadeDesktopOs({
     };
   }, []);
 
-  // Drive deterministic 6.0-second BIOS -> SHUBAN_OS boot sequence & boot audio
+  // Drive deterministic 4.0-second BIOS -> SHUBAN_OS boot sequence & boot audio
   useEffect(() => {
     audioManager.setBootActive(booting);
     if (!booting) return;
@@ -280,7 +280,7 @@ export default function ArcadeDesktopOs({
     };
   }, [booting]);
 
-  // Close Start Menu / Popovers on Escape (do NOT skip the 6s boot screen)
+  // Close Start Menu / Popovers on Escape (do NOT skip the 4s boot screen)
   useEffect(() => {
     const onKeyDown = (e: KeyboardEvent) => {
       if (e.key === "Escape") {
@@ -749,7 +749,7 @@ export default function ArcadeDesktopOs({
                       className="w-full h-[22px] px-1.5 flex items-center gap-1.5 text-left font-ui font-medium text-[12px] leading-none text-[#a93115] hover:bg-[#343d48] hover:text-putty-light transition-colors"
                     >
                       <RotateCcw size={13} className="shrink-0" />
-                      <span className="truncate">Reboot OS (6s)</span>
+                      <span className="truncate">Reboot OS (4s)</span>
                     </button>
                   </li>
                 </ul>
@@ -1118,7 +1118,7 @@ export default function ArcadeDesktopOs({
           booting ? "bg-[#000000]" : "bg-[#141820]"
         }`}
       >
-        {/* Top Handheld Marquee (hidden during cold 6s boot so screen stays pure black) */}
+        {/* Top Handheld Marquee (hidden during cold 4s boot so screen stays pure black) */}
         {!booting && (
           <header className="bg-[#0e141b] border-b-2 border-[#273340] px-2 py-2 flex items-center justify-between gap-1.5 shrink-0">
             <div className="min-w-0 flex items-center gap-1.5">
@@ -1670,7 +1670,7 @@ export default function ArcadeDesktopOs({
                   onClick={triggerReboot}
                   className="os-btn px-3 py-2 text-left font-ui text-xs font-bold text-[#a93115] flex items-center gap-2"
                 >
-                  <RotateCcw size={14} /> Reboot OS (6s)
+                  <RotateCcw size={14} /> Reboot OS (4s)
                 </button>
               </div>
             </div>

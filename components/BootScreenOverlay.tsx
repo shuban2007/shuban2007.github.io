@@ -5,7 +5,7 @@ import { motion } from "framer-motion";
 import { Check, Cpu, Volume2 } from "lucide-react";
 import { assetUrl } from "@/lib/asset-path";
 
-export const BOOT_DURATION_MS = 6000;
+export const BOOT_DURATION_MS = 4000;
 
 interface BootScreenOverlayProps {
   elapsedMs: number;
@@ -16,32 +16,32 @@ interface BootScreenOverlayProps {
 
 const POST_CHECKS = [
   {
-    atMs: 800,
+    atMs: 500,
     label: "Loading kernel audio buses & non-overlap channels",
     target: "AUDIO_SYS",
   },
   {
-    atMs: 1450,
+    atMs: 950,
     label: "Verifying builder profile & VISTA 2026 credential",
     target: "SHUBAN_SHINDE",
   },
   {
-    atMs: 2150,
+    atMs: 1400,
     label: "Mounting local zero-upload WASM codecs & 3D sandbox",
     target: "CONCOM / ASTRA",
   },
   {
-    atMs: 2850,
+    atMs: 1850,
     label: "Indexing interactive 2024–2026 journey track",
     target: "DEV_ROADMAP.EXE",
   },
   {
-    atMs: 3550,
+    atMs: 2300,
     label: "Staging 3-stage pixel plane & seasonal soundtrack",
     target: "PIXEL_PLANE / BGM",
   },
   {
-    atMs: 4250,
+    atMs: 2800,
     label: "Attaching OS_Wallpaper & live telemetry tray",
     target: "SHUBAN_OS 2.6",
   },
@@ -57,10 +57,10 @@ export default function BootScreenOverlay({
   const progressPct = Math.round((clampedMs / BOOT_DURATION_MS) * 100);
   const secondsLeft = Math.max(0, (BOOT_DURATION_MS - clampedMs) / 1000).toFixed(1);
   const elapsedSec = (clampedMs / 1000).toFixed(1);
-  const isSystemReady = clampedMs >= 5000;
-  const isFadingOut = clampedMs >= 5750;
+  const isSystemReady = clampedMs >= 3300;
+  const isFadingOut = clampedMs >= 3750;
   const fadeOpacity = isFadingOut
-    ? Math.max(0, 1 - (clampedMs - 5750) / (BOOT_DURATION_MS - 5750))
+    ? Math.max(0, 1 - (clampedMs - 3750) / (BOOT_DURATION_MS - 3750))
     : 1;
 
   const totalSegments = 24;
@@ -71,7 +71,7 @@ export default function BootScreenOverlay({
 
   return (
     <motion.section
-      aria-label="SHUBAN_OS 6-Second System Boot Sequence"
+      aria-label="SHUBAN_OS 4-Second System Boot Sequence"
       data-region="boot-screen"
       onClick={onUnlockAudio}
       initial={{ opacity: 1 }}
@@ -107,7 +107,7 @@ export default function BootScreenOverlay({
           </div>
 
           <div className="px-2.5 py-1 bg-[#08151a] border border-amber/50 font-mono text-[11px] text-amber uppercase shrink-0">
-            INIT // 6.0S
+            INIT // 4.0S
           </div>
         </div>
 
@@ -168,7 +168,7 @@ export default function BootScreenOverlay({
                 : "LOADING OS MODULES & PHOSPHOR DESKTOP..."}
             </span>
             <span className="text-cyan tabular-nums">
-              {elapsedSec}s / 6.0s ({progressPct}% · -{secondsLeft}s)
+              {elapsedSec}s / 4.0s ({progressPct}% · -{secondsLeft}s)
             </span>
           </div>
 

@@ -316,7 +316,7 @@ class OsAudioCoordinator {
     }
 
     if (this.state.bootActive) {
-      // During 6s OS boot, suspend OS BGM and Mini-Game BGM so boot sound stands alone cleanly
+      // During 4s OS boot, suspend OS BGM and Mini-Game BGM so boot sound stands alone cleanly
       this.osBgmAudio?.pause();
       this.miniGameBgmAudio?.pause();
       return;
