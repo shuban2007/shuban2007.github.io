@@ -569,10 +569,6 @@ export function TrayVolumePopover({
             className="w-full accent-[#38d5d8] cursor-pointer"
           />
         </label>
-
-        <p className="font-ui text-[12px] text-putty/85 leading-snug">
-          Defaults: BGM 25% · Game SFX 50%. Changing volume auto-pauses active mini-games.
-        </p>
       </div>
     </motion.section>
   );
